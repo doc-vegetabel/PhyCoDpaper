@@ -1,0 +1,15 @@
+sheet_name,manuscript_ref,notes,csv_mirror
+Fig2_NREL5MW_Kinematics,"Main Fig. 2a, Table 1, S1",3-seed mean/SD; core 3 models + EB,source_data/csv/Fig2_NREL5MW_Kinematics.csv
+Fig2_Native_Acceleration,"Main Fig. 2, Table 1, S13",3-seed mean/SD; a_native_diffeb is manuscript primary native accel metric,source_data/csv/Fig2_Native_Acceleration.csv
+Fig2_3_6Model_BySeed,"Main Figs. 2-3, Table 1, S1-S3","Per-seed scores across all 6 models on Main31, 20-s, Aero9",source_data/csv/Fig2_3_6Model_BySeed.csv
+Fig4_CrossBlade_ZeroShot,"Main Fig. 4a,c,d, Table 1, S6",3-seed mean/SD across IEA 10/15/22-MW (n=20 cases each),source_data/csv/Fig4_CrossBlade_ZeroShot.csv
+Fig4_CrossBlade_NativeAcc,"Main Fig. 4e,f, S13",Representative seed 20240517 native BeamDyn accel on IEA 10/15/22-MW,source_data/csv/Fig4_CrossBlade_NativeAcc.csv
+Fig4_IEA15MW_FewShot,"Main Fig. 4b,c, Table 1, S7",3-seed mean/SD after 24-case adaptation on IEA 15-MW,source_data/csv/Fig4_IEA15MW_FewShot.csv
+Fig4_IEA22MW_FewShot,"Main Fig. 4b,d, Table 1, S20",3-seed mean/SD after 24-case adaptation on IEA 22-MW,source_data/csv/Fig4_IEA22MW_FewShot.csv
+Fig5_Attribution_ForceNM,"Main Fig. 5d, S17",3-seed mean/SD for strict 1:1 240-step Force-Modal-NM,source_data/csv/Fig5_Attribution_ForceNM.csv
+Fig5_Attribution_3POD,"Main Fig. 5d, S17",3-seed mean/SD for 3-POD-RT (no Newmark solver),source_data/csv/Fig5_Attribution_3POD.csv
+Fig6_5Gamma_Intervention,"Main Fig. 6d,e, S19a",3-seed mean/SD across 5 gamma levels; unified 12-digit a_hp_diff & a_nat,source_data/csv/Fig6_5Gamma_Intervention.csv
+Fig6_Damping_Control,S19b,Deterministic physical-core fits for damp_type=1 vs damp_type=0,source_data/csv/Fig6_Damping_Control.csv
+Fig7_Roughness_Summary,"Main Fig. 7b, S1, S3",3-seed mean/SD correction-field Y roughness ratio,source_data/csv/Fig7_Roughness_Summary.csv
+Fig8_Screening500_Summary,"Main Fig. 8b-d, S21",3-seed mean/SD across 500 cases (raw + val31-calibrated LPF),source_data/csv/Fig8_Screening500_Summary.csv
+Fig8_Screening500_TruthEB,"Main Fig. 8, S21",500-case BeamDyn native truth and EB baseline metrics,source_data/csv/Fig8_Screening500_TruthEB.csv

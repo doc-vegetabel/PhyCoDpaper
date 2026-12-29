@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+outputs/
+checkpoints/
+metrics/
+beamdyn_inputs/
+trajectories_*/
+*.out
+*.ech
+*.log
